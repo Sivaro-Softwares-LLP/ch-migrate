@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/sivaro/ch-migrate/internal/engine"
+	"github.com/Sivaro-Softwares-LLP/ch-migrate/internal/engine"
 )
 
 type FSLoader struct {

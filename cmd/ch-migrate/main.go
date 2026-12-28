@@ -8,9 +8,9 @@ import (
 	"time"
 
 	"github.com/ClickHouse/clickhouse-go/v2"
-	"github.com/sivaro/ch-migrate/internal/clickhouse"
-	"github.com/sivaro/ch-migrate/internal/engine"
-	"github.com/sivaro/ch-migrate/internal/parser"
+	"github.com/Sivaro-Softwares-LLP/ch-migrate/internal/clickhouse"
+	"github.com/Sivaro-Softwares-LLP/ch-migrate/internal/engine"
+	"github.com/Sivaro-Softwares-LLP/ch-migrate/internal/parser"
 )
 
 func main() {

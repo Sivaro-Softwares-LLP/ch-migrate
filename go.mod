@@ -1,4 +1,4 @@
-module github.com/sivaro/ch-migrate
+module github.com/Sivaro-Softwares-LLP/ch-migrate
 
 go 1.23
 

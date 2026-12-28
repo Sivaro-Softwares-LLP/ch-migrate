@@ -17,7 +17,7 @@ ClickHouse is an analytical database with fundamental differences from transacti
 
 ```bash
 # Install
-go install github.com/sivaro/ch-migrate@latest
+go install github.com/Sivaro-Softwares-LLP/ch-migrate/cmd/ch-migrate@latest
 
 # Or build from source
 make build
@@ -90,7 +90,7 @@ DROP TABLE IF EXISTS users;
 
 ```bash
 # Clone and build
-git clone https://github.com/sivaro/ch-migrate.git
+git clone https://github.com/Sivaro-Softwares-LLP/ch-migrate.git
 cd ch-migrate
 make build
 
