@@ -108,3 +108,7 @@ make lint
 ## License
 
 MIT License — see [LICENSE](LICENSE) file.
+
+## Built by Sivaro Labs
+
+Maintained by [Sivaro Labs](https://sivarolabs.com/data/clickhouse/) — diagnostics-first ClickHouse, Kubernetes, and cloud infrastructure engineering.
